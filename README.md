@@ -2,11 +2,13 @@
 
 Python backend development, REST APIs, relational databases, automated testing and data processing. Open to long-term, full-time remote opportunities.
 
+[Portfolio website](https://eminchyldyrly.github.io/EminChyldyrly/)
+
 ## Featured projects
 
 | Project | Engineering focus |
 |---|---|
-| [Taskboard API](https://github.com/EminChyldyrly/taskboard-api) | FastAPI, PostgreSQL, SQLAlchemy, Alembic, JWT authentication, participant-based access control, Docker Compose and CI |
+| [Taskboard API](https://github.com/EminChyldyrly/taskboard-api) | FastAPI and PostgreSQL. Argon2id password upgrades, JWT validation, Redis rate limits and caching, Celery reports, and Prometheus metrics. [Architecture and local demo](https://github.com/EminChyldyrly/taskboard-api/blob/main/README.en.md#authentication-and-operations) · [CI run](https://github.com/EminChyldyrly/taskboard-api/actions/runs/46443653777) |
 | [EduRisk](https://github.com/EminChyldyrly/edurisk) | Academic project on early educational risk prediction, explainability, fairness and instructor-facing interfaces |
 | [Vacancy Analytics](https://github.com/EminChyldyrly/vacancy-analytics) | Python and SQL analytics, SQLite, CTEs, window functions and reporting |
 
@@ -31,7 +33,7 @@ These skills are demonstrated through independent and academic projects.
 
 ## Technology stack
 
-Python · FastAPI · SQLAlchemy · Alembic · PostgreSQL · SQLite · Docker · GitHub Actions · pytest · unittest · pandas · NumPy · scikit-learn · openpyxl · Go (CLI) · basic C++
+Python · FastAPI · SQLAlchemy · Alembic · PostgreSQL · SQLite · Redis · Celery · Prometheus · Grafana · Docker · GitHub Actions · pytest · unittest · pandas · NumPy · scikit-learn · openpyxl · Go (CLI) · basic C++
 
 ## На русском
 
