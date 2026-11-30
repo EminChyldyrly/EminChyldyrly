@@ -1,28 +1,40 @@
-# Привет, я Эмин 👋
+# Emin Chyldyrly | Python Backend Developer
 
-Студент. Занимаюсь образовательной аналитикой и ИИ в образовании, пишу на Python, Go и SQL, интересуюсь математикой.
+Python backend development, REST APIs, relational databases, automated testing and data processing. Open to long-term, full-time remote opportunities.
 
-## Проекты
+## Featured projects
 
-| Проект | О чём |
+| Project | Engineering focus |
 |---|---|
-| [**edurisk**](https://github.com/EminChyldyrly/edurisk) | Дипломная работа: раннее выявление студентов группы риска по данным LMS: временные ряды, объяснимость, справедливость, интерфейс преподавателя |
-| [**mathgen**](https://github.com/EminChyldyrly/mathgen) | Генератор и проверка задач по математике, точная арифметика, PDF-листки с вариантами и ключом |
-| [**mathsteps**](https://github.com/EminChyldyrly/mathsteps) | Решатель задач по линейной алгебре, дискретной математике и аналитической геометрии с ходом решения |
-| [**mathtutor**](https://github.com/EminChyldyrly/mathtutor) | Консольный тренажёр: генерирует задачи, проверяет ответы и объясняет типичные ошибки |
-| [**vacancy-analytics**](https://github.com/EminChyldyrly/vacancy-analytics) | Анализ рынка вакансий на Python и SQL: SQLite, оконные функции, CTE, представления |
-| [**excel-report-automation**](https://github.com/EminChyldyrly/excel-report-automation) | Из «грязной» выгрузки заказов (CSV/XLSX) собирает Excel-отчёт с формулами и графиками: чистка дат, чисел и дубликатов |
-| [**csvtidy**](https://github.com/EminChyldyrly/csvtidy) | Утилита на Go: чистит «грязные» CSV (кодировка, числа, даты, дубликаты) и считает сводки, без зависимостей |
-| [**taskboard-api**](https://github.com/EminChyldyrly/taskboard-api) | REST API трекера задач: FastAPI, PostgreSQL, JWT, роли автора и исполнителя, миграции Alembic, Docker Compose, тесты и CI |
+| [Taskboard API](https://github.com/EminChyldyrly/taskboard-api) | FastAPI, PostgreSQL, SQLAlchemy, Alembic, JWT authentication, participant-based access control, Docker Compose and CI |
+| [EduRisk](https://github.com/EminChyldyrly/edurisk) | Academic project on early educational risk prediction, explainability, fairness and instructor-facing interfaces |
+| [Vacancy Analytics](https://github.com/EminChyldyrly/vacancy-analytics) | Python and SQL analytics, SQLite, CTEs, window functions and reporting |
 
-## Стек
+## Practical development experience
 
-Python · FastAPI · SQL (SQLite, PostgreSQL) · Docker · scikit-learn, pandas, NumPy · Excel (openpyxl) · Go (CLI-утилита), основы C++
+- REST API design, request validation, authentication and resource-level authorization.
+- Relational database modeling, SQL queries and schema migrations.
+- Unit and integration testing, containerized development and automated CI.
+- Data processing, reporting and predictive analytics.
 
-## Что мне интересно
+These skills are demonstrated through independent and academic projects.
 
-Ранние предупреждения для преподавателей без «чёрных ящиков», справедливость и приватность в учебной аналитике, точная арифметика и пошаговые объяснения решений.
+## Additional projects
 
----
+| Project | Description |
+|---|---|
+| [mathgen](https://github.com/EminChyldyrly/mathgen) | Exact-arithmetic math problem generation and PDF worksheets |
+| [mathsteps](https://github.com/EminChyldyrly/mathsteps) | Step-by-step solutions for linear algebra, discrete mathematics and analytic geometry |
+| [mathtutor](https://github.com/EminChyldyrly/mathtutor) | Adaptive console math trainer with feedback |
+| [excel-report-automation](https://github.com/EminChyldyrly/excel-report-automation) | CSV/XLSX cleaning and Excel reporting with formulas and charts |
+| [csvtidy](https://github.com/EminChyldyrly/csvtidy) | Dependency-free Go CLI for CSV normalization and summaries |
 
-*Hi, I'm Emin. A student working on educational analytics and AI in education, writing Python and SQL. The projects above come with Russian READMEs and English versions (README.en.md).*
+## Technology stack
+
+Python · FastAPI · SQLAlchemy · Alembic · PostgreSQL · SQLite · Docker · GitHub Actions · pytest · unittest · pandas · NumPy · scikit-learn · openpyxl · Go (CLI) · basic C++
+
+## На русском
+
+Python Backend Developer. Разрабатываю REST API, приложения с реляционными базами данных, инструменты автоматизации и аналитики. Практические навыки демонстрирую в самостоятельных и учебных проектах. Учусь в университете, занимаюсь образовательной аналитикой, интересуюсь объяснимостью моделей, приватностью и математикой.
+
+Рассматриваю постоянную полностью удалённую работу. Документация проектов доступна на русском и английском языках.
